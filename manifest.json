@@ -1,8 +1,0 @@
-{
-    "id": "game2048",
-    "name": "2048",
-    "loadsBackend": false,
-    "entry": "/main.qml",
-    "canHaveMultipleFrontends": false,
-    "supportsScaling": true
-}
